@@ -19,6 +19,9 @@
       "autoconnect": false,
       "whitelist": false,
       "accent": "#ff0000",
+      "protection": {
+        "revision": 0
+      },
       "modules": [
         {
           "id": "net.fabricmc:fabric-loader:0.20.1",
@@ -2006,6 +2009,160 @@
           }
         },
         {
+          "id": "client.cfg",
+          "name": "client.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 26,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/lib/client.cfg",
+            "MD5": "dd7d24d2b991f7648671c16d0a74c265",
+            "path": "config/xaero/lib/client.cfg"
+          }
+        },
+        {
+          "id": "common.cfg",
+          "name": "common.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 236,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/lib/common.cfg",
+            "MD5": "e085e122e32132e1fa73ac927f7ece81",
+            "path": "config/xaero/lib/common.cfg"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 121,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/lib/profiles/default.cfg",
+            "MD5": "e6a2491cfa99c4163942c19eb7b4c489",
+            "path": "config/xaero/lib/profiles/default.cfg"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 75,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/lib/server_profiles/default.cfg",
+            "MD5": "a7ba1c4e531ad6afe1fa89e86f7dfd6f",
+            "path": "config/xaero/lib/server_profiles/default.cfg"
+          }
+        },
+        {
+          "id": "client.cfg",
+          "name": "client.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 235,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/minimap/client.cfg",
+            "MD5": "7a8d5e6353c7471f6002052f1fbd71bb",
+            "path": "config/xaero/minimap/client.cfg"
+          }
+        },
+        {
+          "id": "common.cfg",
+          "name": "common.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 147,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/minimap/common.cfg",
+            "MD5": "48d56532be92f58e976a2d1753abdd35",
+            "path": "config/xaero/minimap/common.cfg"
+          }
+        },
+        {
+          "id": "default_radar_categories_client.json",
+          "name": "default_radar_categories_client.json",
+          "type": "File",
+          "artifact": {
+            "size": 5531,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/minimap/default_radar_categories_client.json",
+            "MD5": "26b673099007e923a7536548f47dfe1d",
+            "path": "config/xaero/minimap/default_radar_categories_client.json"
+          }
+        },
+        {
+          "id": "default_radar_categories_server.json",
+          "name": "default_radar_categories_server.json",
+          "type": "File",
+          "artifact": {
+            "size": 4597,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/minimap/default_radar_categories_server.json",
+            "MD5": "7ffe568a308241b93166af2d45ce79c7",
+            "path": "config/xaero/minimap/default_radar_categories_server.json"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 3569,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/minimap/profiles/default.cfg",
+            "MD5": "5c095c8db2de0849a518a73a17cc62bd",
+            "path": "config/xaero/minimap/profiles/default.cfg"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 75,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/minimap/server_profiles/default.cfg",
+            "MD5": "a7ba1c4e531ad6afe1fa89e86f7dfd6f",
+            "path": "config/xaero/minimap/server_profiles/default.cfg"
+          }
+        },
+        {
+          "id": "client.cfg",
+          "name": "client.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 466,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/world-map/client.cfg",
+            "MD5": "b5d4c155d1c2212ad7f51b89ca67fd80",
+            "path": "config/xaero/world-map/client.cfg"
+          }
+        },
+        {
+          "id": "common.cfg",
+          "name": "common.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 141,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/world-map/common.cfg",
+            "MD5": "b5ddb993fe4200e02fec18254463b2c2",
+            "path": "config/xaero/world-map/common.cfg"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 1379,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/world-map/profiles/default.cfg",
+            "MD5": "f4151e7df2284ff2ab24bef0ca2365c2",
+            "path": "config/xaero/world-map/profiles/default.cfg"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 75,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/config/xaero/world-map/server_profiles/default.cfg",
+            "MD5": "a7ba1c4e531ad6afe1fa89e86f7dfd6f",
+            "path": "config/xaero/world-map/server_profiles/default.cfg"
+          }
+        },
+        {
           "id": "xaerohud.txt",
           "name": "xaerohud.txt",
           "type": "File",
@@ -2048,6 +2205,18 @@
             "MD5": "df36a9c5c341b2efb36fb3a60800d0cb",
             "path": "config/zoomify.json"
           }
+        },
+        {
+          "id": "options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 7651,
+            "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/options.txt",
+            "MD5": "cd34e9090f6826eb943b7c4a52f7ba7a",
+            "path": "options.txt"
+          },
+          "policy": "free"
         },
         {
           "id": "+1.21.3 Fresh Moves v3.1.1 (With Animated Eyes).zip",

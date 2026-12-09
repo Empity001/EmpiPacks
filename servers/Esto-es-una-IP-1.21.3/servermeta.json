@@ -14,5 +14,15 @@
   "fabric": {
     "version": "0.20.1"
   },
-  "untrackedFiles": []
+  "untrackedFiles": [],
+  "protection": {
+    "default": "locked",
+    "revision": 0,
+    "rules": [
+      {
+        "path": "options.txt",
+        "mode": "free"
+      }
+    ]
+  }
 }

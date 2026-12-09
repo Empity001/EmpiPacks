@@ -1,0 +1,18 @@
+{
+  "$schema": "file:///C:/Users/srelm/EmpiPacksRoot/schemas/ServerMetaSchema.schema.json",
+  "meta": {
+    "version": "1.0.0",
+    "name": "Esto es una IP",
+    "description": "",
+    "icon": "",
+    "address": "EstoEsUnaIp.aternos.me",
+    "mainServer": false,
+    "autoconnect": false,
+    "whitelist": false,
+    "accent": "#76ed70"
+  },
+  "fabric": {
+    "version": "0.20.1"
+  },
+  "untrackedFiles": []
+}

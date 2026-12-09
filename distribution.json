@@ -18,7 +18,7 @@
       "mainServer": false,
       "autoconnect": false,
       "whitelist": false,
-      "accent": "#76ed70",
+      "accent": "#ff0000",
       "modules": [
         {
           "id": "net.fabricmc:fabric-loader:0.20.1",
@@ -2144,7 +2144,7 @@
           "artifact": {
             "size": 25,
             "url": "https://empity001.github.io/EmpiPacks/servers/Esto-es-una-IP-1.21.3/files/theme.json",
-            "MD5": "0422a09222944b462e008a10f141eb64",
+            "MD5": "468b44e86ef73077d580e88d1532ebb2",
             "path": "theme.json"
           }
         }

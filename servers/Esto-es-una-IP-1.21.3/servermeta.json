@@ -9,7 +9,7 @@
     "mainServer": false,
     "autoconnect": false,
     "whitelist": false,
-    "accent": "#76ed70"
+    "accent": "#ff0000"
   },
   "fabric": {
     "version": "0.20.1"

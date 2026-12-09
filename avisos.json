@@ -1,135 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-09-27T06:44:08.201Z",
+  "generatedAt": "2026-12-09T02:07:57.572Z",
   "launcher": {},
-  "notices": [
-    {
-      "id": "nmujg954yccb8",
-      "title": "Aviso nuevo",
-      "severity": "critical",
-      "targets": [
-        "TR-world-project-1.21.1"
-      ],
-      "page": "avisos/nmujg954yccb8-ea15c74406.webp",
-      "pageHash": "ea15c74406",
-      "summary": "COMUNICADO Este modpack NO es mio Este modpack no es mio, solo lo subo aqui para tenerlo a la mano, todos los creditos a su creador nulneyr Gracias por leerlo.",
-      "publishedAt": "2026-09-27T06:40:37.955Z",
-      "expiresAt": null
-    },
-    {
-      "id": "nmuan24u5624c",
-      "title": "Ui no, que critico",
-      "severity": "critical",
-      "targets": [
-        "Fast-Version---Retirada-26.3"
-      ],
-      "page": "avisos/nmuan24u5624c-97f994dea9.webp",
-      "pageHash": "97f994dea9",
-      "summary": "COMUNICADO Apoco si muy critico Gracias por leerlo.",
-      "publishedAt": "2026-09-21T02:41:12.701Z",
-      "expiresAt": null
-    },
-    {
-      "id": "nmuan03gv1669",
-      "title": "Aviso algo importaten?",
-      "severity": "important",
-      "targets": [
-        "Fast-Version---Mantenimiento-26.3"
-      ],
-      "page": "avisos/nmuan03gv1669-80ef964901.webp",
-      "pageHash": "80ef964901",
-      "summary": "COMUNICADO Eso no eran tacos Gracias por leerlo.",
-      "publishedAt": "2026-09-21T02:39:37.615Z",
-      "expiresAt": null
-    },
-    {
-      "id": "nmuamy7ui078a",
-      "title": "Avino normal, superinformativo",
-      "severity": "info",
-      "targets": [
-        "Fast-Version-26.3"
-      ],
-      "page": "avisos/nmuamy7ui078a-363679f70c.webp",
-      "pageHash": "363679f70c",
-      "summary": "COMUNICADO Deltatula 4ever Gracias por leerlo.",
-      "publishedAt": "2026-09-21T02:38:09.979Z",
-      "expiresAt": null
-    },
-    {
-      "id": "nmuaiob373cd9",
-      "title": "Bienvenilodraos",
-      "severity": "critical",
-      "targets": [
-        "*"
-      ],
-      "page": "avisos/nmuaiob373cd9-6bf4c59df9.webp",
-      "pageHash": "6bf4c59df9",
-      "summary": "COMUNICADO Bienvenidowos Hola a todos los que vienen a jugar a este... Launcher chistoso. Aqui estaran todas las versiones y/o modpacks que agregue yo (Empi) o mis amigowos. Esto lo hice pensando en la comodidad de muchos para diferentes escenarios, asique espero no tengan muchos problemas. En todo caso si tienen un error porfa escribir a este correo con su error bien explicado ;3 empi.ty001@gmail",
-      "publishedAt": "2026-09-21T00:38:29.155Z",
-      "expiresAt": null
-    }
-  ],
+  "notices": [],
   "modpacks": {
-    "CulonesRPG-26.1.2": {
-      "maintenance": {
-        "active": true,
-        "message": "",
-        "until": null,
-        "allow": []
-      },
-      "schedule": {
-        "from": null,
-        "until": "2026-09-20T21:08:00.000Z"
-      }
-    },
-    "Fast-Version---Mantenimiento-26.3": {
-      "maintenance": {
-        "active": true,
-        "message": "Ya volvemos",
-        "until": "2115-09-21T01:35:00.000Z",
-        "allow": []
-      }
-    },
-    "Fast-Version---Retirada-26.3": {
-      "maintenance": {
-        "active": true,
-        "message": "",
-        "until": null,
-        "allow": []
-      },
-      "schedule": {
-        "from": null,
-        "until": "2026-09-21T01:35:00.000Z"
-      }
-    },
-    "Zombies-Modpack-1.20.1": {
-      "maintenance": {
-        "active": true,
-        "message": "",
-        "until": null,
-        "allow": []
-      },
-      "schedule": {
-        "from": null,
-        "until": "2026-09-22T07:05:00.000Z"
-      }
-    },
-    "Fast-Version-26.3": {
-      "maintenance": {
-        "active": true,
-        "message": "",
-        "until": null,
-        "allow": []
-      },
-      "schedule": {
-        "from": null,
-        "until": "2026-09-22T07:11:00.000Z"
-      }
-    },
     "PanolisSMP-1.21.11": {
-      "schedule": {
-        "from": null,
-        "until": "2026-09-27T05:50:00.000Z"
+      "maintenance": {
+        "active": true,
+        "message": "",
+        "until": null,
+        "allow": []
+      }
+    },
+    "PanolisSMP-1.21.11-Lite-1.21.11": {
+      "maintenance": {
+        "active": true,
+        "message": "",
+        "until": null,
+        "allow": []
+      }
+    },
+    "TR-world-project-1.21.1": {
+      "maintenance": {
+        "active": true,
+        "message": "",
+        "until": null,
+        "allow": []
       }
     }
   }

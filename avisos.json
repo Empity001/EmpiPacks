@@ -1,8 +1,48 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T02:07:57.572Z",
+  "generatedAt": "2026-12-12T02:36:26.086Z",
   "launcher": {},
-  "notices": [],
+  "notices": [
+    {
+      "id": "nmxjszhz2b3a2",
+      "title": "Aviso nuevo",
+      "severity": "critical",
+      "targets": [
+        "Esto-es-una-IP-1.21.3"
+      ],
+      "page": "avisos/nmxjszhz2b3a2-754665a9f5.webp",
+      "pageHash": "754665a9f5",
+      "summary": "COMUNICADO TÍTULO DEL COMUNICADO Escribe aquí el texto. En dos columnas se lee mejor cuando es largo. Gracias por leerlo.",
+      "publishedAt": "2026-12-12T02:36:10.046Z",
+      "expiresAt": null
+    },
+    {
+      "id": "nmxjsz5b10624",
+      "title": "Aviso nuevo",
+      "severity": "important",
+      "targets": [
+        "Esto-es-una-IP-1.21.3"
+      ],
+      "page": "avisos/nmxjsz5b10624-496d5ecc58.webp",
+      "pageHash": "496d5ecc58",
+      "summary": "ALGO IMPORTANTE HA PASADO + Primera cosa que quieres contar + Segunda cosa + Tercera cosa",
+      "publishedAt": "2026-12-12T02:35:53.630Z",
+      "expiresAt": null
+    },
+    {
+      "id": "nmxjsxmvx1612",
+      "title": "Aviso nuevo",
+      "severity": "info",
+      "targets": [
+        "*"
+      ],
+      "page": "avisos/nmxjsxmvx1612-f6ba7b5236.webp",
+      "pageHash": "f6ba7b5236",
+      "summary": "EMPI · AVISOS mE PIcan Los COCOs",
+      "publishedAt": "2026-12-12T02:34:43.101Z",
+      "expiresAt": null
+    }
+  ],
   "modpacks": {
     "PanolisSMP-1.21.11": {
       "maintenance": {
